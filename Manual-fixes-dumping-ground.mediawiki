@@ -1,9 +1,86 @@
 This is a place to quickly move things out Issues, for further investigation, or migration to [[Manual Fixes Needed]].
 
----
-
 === Cathy Wagantal #1775788095793842 is a misspelled name ===
 
 We have already added a P39 statement to https://www.wikidata.org/wiki/Q22116843 (Cathy Wagantall).
 Cathy is an MP in the Canadian House of Commons and this transaction is currently in 'reconcilable'.
+
+=== VACANT is not an MP #204359646980786 ===
+
+VACANT is not an MP in the Canadian House of Commons. The transaction has been verified in error.
+
+=== Andrew Wilkinson: Politician with incorrect Wikidata link ===
+
+Andrew Wilkinson is a politician in British Columbia with a Transaction ID of 1481475245294174
+His record links to a Wikidata item about an 18th century British MP with the same name
+
+=== Karen Ludwig: national politician from New Brunswick not in NB legislature ===
+
+Karen Ludwig is on the New Brunswick pages and has a Transaction ID of 156155758337209
+She is not a member of the Legislative Assembly of New Brunswick but she does represent the riding of New Brunswick Southwest in the House of Commons of Canada.
+I seem to recall that have seen quite a few duplicates for Karen - apologies for not having kept those IDs
+
+Related to this; https://puc-ca.mysociety.org/person/871981413008386/matches it's the right FB page but of course she's an MP not an MLA
+
+=== Ted Adel - Yukon - incorrect constituency ===
+I have mistakenly verified Ted Adel Transaction ID 162263077948775 although his constituency is incorrect.
+In Verification Pages we have him down as being from Copperbelt South, it is actually Copperbelt North.
+
+=== seamus oreagan - member of the House of Commons of Canada ===
+
+When reconciling seamus oreagan / St. John's South--Mount Pearl for House of Commons
+His wikidata item is not showing up I believe because of a misspelling.
+His name is spelt Seamus O'Regan (Q7440780)
+
+We have already created a P39 statement for https://www.wikidata.org/wiki/Q7440780 (Seamus O'Regan).
+
+=== Reconciliation mispelling: Bob Waner: Medicine Hat ===
+BOb Waner for district of Medicine Hat should be spelt:
+Bob Wanner (Q19881159)
+
+=== 254950968580727 incorrectly marked as incorrect ===
+The suggestion for Carlos Silva as mayor of Neembucu in Paraguay (transaction 254950968580727) was mistakenly marked as incorrect because the reference URL was for a different region.
+
+The reference URL has been updated, but the transaction still needs resetting or marking as correct
+
+=== Massimo Baldini - incorrectly verified ===
+
+Transaction ID 1682491105152692
+Massimo has been verified as a member of the Regional Council of Tuscany, but he does not appear on the list of councilors at http://www.consiglio.regione.toscana.it/consiglieri/default
+There is a Massimo Baldi which is probably where the confusion lies. Massimo Baldini is the name of a member of the senate.
+
+=== Shouldn't be reconciled: William Amos (House of Commons Canada) ===
+William Amos has been verified, but the Wikipedia and its corresponding Wikidata item are both are under Will Amos, so 'William Amos' doesn't show up in the options when searching
+
+I'm now seeing https://www.wikidata.org/wiki/Q22276800 (Will Amos) in the search which I am able to reconcile. On this WD item his English label is 'Will Amos' while his French label is 'William Amos'. This reflects his en and fr Wikipedia articles respectively.
+I reconciled the above and it made no update to his Wikidata item.
+The above refers to William Amos with Transaction ID 363438750800610.
+
+=== Randy Boissonault verified (House of Commons, Canada) but it is a misspelling ===
+the correct spelling is: Randy Boissonnault
+
+=== Reconciling: Hon.Steven Bailey (Canadian house of commons) ===
+
+When reconciling Hon.Steven Bailey, the only suggested Wikidata ID is:
+https://www.wikidata.org/wiki/Q54927445, which although would be correct would be adding data to a duplicate page. He has an existing WD ID at https://www.wikidata.org/wiki/Q2347478 which is much more rich in data.
+
+I think the issue with not returning correct search results is because he is not called 'Honourable' on Wikipedia.
+
+I've now managed to add the P39 statement to the https://www.wikidata.org/wiki/Q54927445 item
+
+=== Suggestion 162263077948775 verified by mistake ===
+It's Ted Adel who represents Copperbelt North in the Yukon Assembly, but somebody's verified him for the constituency of Copperbelt South. Fortunately Wikidata contains the right data, but the suggestion is just hanging around.
+
+=== Suggestion 1013367505493322 has been verified with a misspelt name ===
+"Francis Nunziata" should be "Frances Nunziata", and as a result of the spelling mistake the search step isn't returning her Wikidata item (which exists).
+
+=== Gudrie Hutchings #305342786658668 is a misspelled name ===
+We have already verified Gudie Hutchings (twice), which is her correctly spelled name, and so we have updated her WD entry with her P39 for this parliamentary term.
+She's a member of the Canadian Houses of Commons and this transaction is currently 'reconcilable'
+
+=== Robert Falcon Oulette #1784251468546686 is a misspelled name ===
+We have already added a P39 statement to the Wikidata for https://www.wikidata.org/wiki/Q22114152 (Robert-Falcon Ouellette).
+Robert is a member of the Canadian Houses of Commons and this transaction is currently 'reconcilable'
+
+
 
