@@ -1,47 +1,21 @@
 This is a place to quickly move things out Issues, for further investigation, or migration to [[Manual Fixes Needed]].
 
-=== Cathy Wagantal #1775788095793842 is a misspelled name ===
-
-We have already added a P39 statement to https://www.wikidata.org/wiki/Q22116843 (Cathy Wagantall).
-Cathy is an MP in the Canadian House of Commons and this transaction is currently in 'reconcilable'.
-
-=== VACANT is not an MP #204359646980786 ===
-
-VACANT is not an MP in the Canadian House of Commons. The transaction has been verified in error.
-
-=== Andrew Wilkinson: Politician with incorrect Wikidata link ===
-
-Andrew Wilkinson is a politician in British Columbia with a Transaction ID of 1481475245294174
-His record links to a Wikidata item about an 18th century British MP with the same name
-
 === Karen Ludwig: national politician from New Brunswick not in NB legislature ===
-
-Karen Ludwig is on the New Brunswick pages and has a Transaction ID of 156155758337209
-She is not a member of the Legislative Assembly of New Brunswick but she does represent the riding of New Brunswick Southwest in the House of Commons of Canada.
-I seem to recall that have seen quite a few duplicates for Karen - apologies for not having kept those IDs
 
 Related to this; https://puc-ca.mysociety.org/person/871981413008386/matches it's the right FB page but of course she's an MP not an MLA
 
 === Ted Adel - Yukon - incorrect constituency ===
 I have mistakenly verified Ted Adel Transaction ID 162263077948775 although his constituency is incorrect.
-In Verification Pages we have him down as being from Copperbelt South, it is actually Copperbelt North.
-
-=== seamus oreagan - member of the House of Commons of Canada ===
-
-When reconciling seamus oreagan / St. John's South--Mount Pearl for House of Commons
-His wikidata item is not showing up I believe because of a misspelling.
-His name is spelt Seamus O'Regan (Q7440780)
-
-We have already created a P39 statement for https://www.wikidata.org/wiki/Q7440780 (Seamus O'Regan).
-
-=== Reconciliation mispelling: Bob Waner: Medicine Hat ===
-BOb Waner for district of Medicine Hat should be spelt:
-Bob Wanner (Q19881159)
+In Verification Pages we have him down as being from Copperbelt South, it is actually Copperbelt North. Unable to fix as he has a blank parliamentary group
 
 === 254950968580727 incorrectly marked as incorrect ===
 The suggestion for Carlos Silva as mayor of Neembucu in Paraguay (transaction 254950968580727) was mistakenly marked as incorrect because the reference URL was for a different region.
 
-The reference URL has been updated, but the transaction still needs resetting or marking as correct
+The reference URL has been updated, but the transaction still needs resetting or marking as correct.
+
+[UPDATE]
+
+Carlos Silva was the outgoing governor of Neembucu
 
 === Massimo Baldini - incorrectly verified ===
 
