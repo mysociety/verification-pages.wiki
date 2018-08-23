@@ -1,9 +1,4 @@
-This is a place to quickly move things out Issues, for further investigation, or migration to [[Manual Fixes Needed]].
-
-=== [FIXED] Karen Ludwig: national politician from New Brunswick not in NB legislature ===
-
-Related to this; https://puc-ca.mysociety.org/person/871981413008386/matches it's the right FB page but of course she's an MP not an MLA
-https://www.wikidata.org/wiki/User:Graemebp/verification/ca/newbrunswick#s:156155758337209 requires no further action
+These are our only outstanding issues
 
 === Ted Adel - Yukon - incorrect constituency ===
 I have mistakenly verified Ted Adel Transaction ID 162263077948775 although his constituency is incorrect.
