@@ -1,9 +1,6 @@
-(Originally migrated from https://github.com/mysociety/verification-pages/issues/105; these may need moved to [[Manual Fixes Needed]] or some other investigation)
-
-
 ***
 
-The following politicians are sitting waiting to be actioned, but they already have at least one full P39 statement for their position in the legislature. Actioning them is liable to create duplicate P39s
+The following politicians were sitting waiting to be actioned, but they already had at least one full P39 statement for their position in the legislature. They were checked with the updated verification tool and now all show one, correct P39 statement.
 
 | Name | Legislature | Transaction ID
 | --- | --- | --- |
@@ -27,7 +24,6 @@ Adding in some I found today from House of Commons Canada:
 | T. J. Harvey | Tobique--Mactaquac | 543844715987612
 | Will Amos | Pontiac | 363438750800610
 | Rob Nicholson | Niagara Falls | 1029425897223571
-| Brian May | Cambridge | 1629079227209142
 
 Adding some in from Quebec National Assembly:
 
@@ -35,7 +31,6 @@ Adding some in from Quebec National Assembly:
 | --- | --- | --- |
 | Julie Bouley | Laviolette | 145056332856505 
 | Carlos Leitão | Robert-Baldwin | 170465797005712
-| Julie Bouley | Laviolette | 449411345489990
 | Gabriel Nadeau Dubois | Gouin | 310924679439984
 
 Adding some from BC legislative assembly:
