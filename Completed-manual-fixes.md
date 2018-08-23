@@ -13,6 +13,8 @@
 | Massimo Baldi | https://is.gd/TOoTOX | misspelled name | Reconciled using updated VP tool |
 | William Amos | https://is.gd/J1uQXd | different spellings of name | Reconciled using updated VP tool |
 | Randy Boissonnault | https://is.gd/JVYKe5 | misspelled name | Reconciled using updated VP tool |
+| Brian May | https://tinyurl.com/y9g4xj5m | misspelled name | Reconciled using updated VP tool |
+| Julie Bouley | https://tinyurl.com/ybuduzlg | misspelled name | Reconciled using updated VP tool |
 
 
 
