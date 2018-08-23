@@ -1,5 +1,5 @@
 == Verification Pages wiki ==
 
 * [[Completed manual fixes]]
-* [[Existing full P39 problems]]
-* [[Manual fixes dumping ground]]
+* [[Former P39 problems]]
+* [[Outstanding manual fixes]]
