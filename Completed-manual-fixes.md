@@ -15,7 +15,9 @@
 | Randy Boissonnault | https://is.gd/JVYKe5 | misspelled name | Reconciled using updated VP tool |
 | Brian May | https://tinyurl.com/y9g4xj5m | misspelled name | Reconciled using updated VP tool |
 | Julie Bouley | https://tinyurl.com/ybuduzlg | misspelled name | Reconciled using updated VP tool |
-
+| Hon.Steven Blaney | https://tinyurl.com/yc32v6ot | name included honorific | Reconciled using updated VP tool |
+| Gudrie Hutchings | https://tinyurl.com/y89qyfqm | misspelled name | Reconciled using updated VP tool |
+| Robert Falcon Oulette | https://tinyurl.com/yaoaxtao | misspelled name | Reconciled using updated VP tool |
 
 
 
